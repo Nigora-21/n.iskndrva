@@ -1,0 +1,46 @@
+.btn1{
+background-color: orange;
+border-top-left-radius: 10px;
+border-top-right-radius: 10px;
+border-bottom-left-radius: 10px;
+width: 70px;
+border-color: orange;
+
+
+}
+.img-fluid{
+    border-top-left-radius: 50px;
+}
+.bw{
+    color: orange;
+}
+.orta{
+ margin-left: 450px;
+
+}
+.chap{
+     width: 538px;
+height: 94px;
+/* margin-top: 100px; */
+opacity: 0.9;
+/* margin-top: 100px; */
+
+}
+
+.chap{
+    margin-top: 100px;
+}
+.rasm{
+    margin-left: 600px;
+    width: 600px;
+    /* margin-bottom: 100px; */
+}
+.yozu{
+     display: inline-block;
+}
+.not{
+    background-color: black;
+    color: white;
+    width: 120px;
+    height: 50px;
+}
